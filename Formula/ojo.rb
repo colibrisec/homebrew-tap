@@ -1,16 +1,16 @@
 class Ojo < Formula
   desc "Security scanner for dependencies, secrets, misconfiguration, and code"
   homepage "https://github.com/colibrisec/ojo"
-  version "0.2.4"
+  version "0.3.0"
   license "GPL-2.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/colibrisec/ojo/releases/download/v0.2.4/ojo_v0.2.4_darwin_arm64"
-      sha256 "277d1943dc9d19baf93755c83b4050b222e48f7418b41db0a18ef776a0822872"
+      url "https://github.com/colibrisec/ojo/releases/download/v0.3.0/ojo_v0.3.0_darwin_arm64"
+      sha256 "9d2999fcc3d65110ec6d5a21aa8b12613983e67d088d06775e8e4d617172c942"
     else
-      url "https://github.com/colibrisec/ojo/releases/download/v0.2.4/ojo_v0.2.4_darwin_amd64"
-      sha256 "89e88de3c44d4a8f41d799081e6b53025fa71adc2aa6465effa2b7b674c733cc"
+      url "https://github.com/colibrisec/ojo/releases/download/v0.3.0/ojo_v0.3.0_darwin_amd64"
+      sha256 "ec38a4eecb08fb925642eed84de8cc744628b7de90ee3efff0ed537634e9f7eb"
     end
   end
 
